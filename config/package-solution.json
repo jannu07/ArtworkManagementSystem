@@ -1,0 +1,41 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "artwork-management-system-client-side-solution",
+    "id": "ef5b417c-20b2-468b-a38d-948aae13dfb8",
+    "version": "1.0.0.4",
+    "includeClientSideAssets": true,
+    
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "ArtworkManagementSystem description"
+      },
+      "longDescription": {
+        "default": "ArtworkManagementSystem description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "artwork-management-system Feature",
+        "description": "The feature that activates elements of the artwork-management-system solution.",
+        "id": "6c170f3f-d806-4ddd-91da-93a159acc79b",
+        "version": "1.0.0.2"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/artwork-management-system.sppkg"
+  }
+}
